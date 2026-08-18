@@ -1,4 +1,4 @@
-# Clase 12 — Las abstracciones parallel y task
+# Ejercicio 12 — Las abstracciones parallel y task
 
 Fundamentos de Programación Funcional y Concurrente
 Escuela de Ingeniería de Sistemas y Computación, Universidad del Valle
